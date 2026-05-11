@@ -1,0 +1,2 @@
+# email-automation
+Personalization emails 
